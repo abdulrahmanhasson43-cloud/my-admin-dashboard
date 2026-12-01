@@ -1,0 +1,15 @@
+{
+  "name": "naguib-portfolio",
+  "private": true,
+  "workspaces": ["apps/*"],
+  "scripts": {
+    "dev:web": "npm run dev -w @naguib/web",
+    "dev:api": "npm run dev -w @naguib/api",
+    "build": "npm run build -w @naguib/web",
+    "build:api": "npm run build -w @naguib/api",
+    "typecheck": "npm run typecheck -w @naguib/api && npm run typecheck -w @naguib/web"
+  },
+  "dependencies": {
+    "next": "^15.1.0"
+  }
+}
